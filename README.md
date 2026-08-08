@@ -1,5 +1,5 @@
 # 💫 About Me:
-Artificial Intelligence and Machine Learning at the intersection of cybersecurity<br>Happy to collaborate and work towards open source contributions and other goals<br>Currently learning new Language and Frameworks, with emphasis on cs fundamentals<br>Im a Final Year CSE Student at MSRIT
+Artificial Intelligence and Machine Learning at the intersection of cybersecurity<br>Happy to collaborate and work towards open source works and projects<br> Final Year CSE Student at MSRIT
 
 
 ## 🌐 Socials:
