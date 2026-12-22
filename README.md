@@ -35,12 +35,12 @@
 
 ### 🚀 Featured Projects
 
-| Project | What it does | Result | Status |
-| :-- | :-- | :-- | :-: |
-| 🎣 **[SE Shield](https://github.com/Kirtan5928/SE_Shield)** | Detects phishing and social engineering messages | **96.9%** recall and precision on 10,925 held-out messages (first-stage classifier) | [![tests](https://github.com/Kirtan5928/SE_Shield/actions/workflows/tests.yml/badge.svg)](https://github.com/Kirtan5928/SE_Shield/actions) |
-| 🗺️ **[ThreatMapper Pro](https://github.com/Kirtan5928/ThreatMapper-Pro)** | Maps log lines to MITRE ATT&CK techniques | False alarms cut from **608 to 0** on 2,000 real Hadoop logs, after tuning two rules on them | [![tests](https://github.com/Kirtan5928/ThreatMapper-Pro/actions/workflows/tests.yml/badge.svg)](https://github.com/Kirtan5928/ThreatMapper-Pro/actions) |
-| 📑 **[RAG Compliance Copilot](https://github.com/Kirtan5928/rag-compliance-copilot)** | Answers questions on ESG reports and cites the page | Recall@5 up from **78% to 94%** with hybrid search, on 18 questions | [![backend](https://github.com/Kirtan5928/rag-compliance-copilot/actions/workflows/backend.yml/badge.svg)](https://github.com/Kirtan5928/rag-compliance-copilot/actions) |
-| 🌐 **[Cross-Dataset NIDS](https://github.com/Kirtan5928/NIDS-Cross-Dataset)** | Detects network intrusions across two public datasets | **97.3%** accuracy on UNSW-NB15, the harder dataset | |
+| Project | Result | Status |
+| :-- | :-- | :-: |
+| **[SE Shield](https://github.com/Kirtan5928/SE_Shield)** | **96.9%** recall and precision on 10,925 held-out messages (first-stage classifier) | [![tests](https://github.com/Kirtan5928/SE_Shield/actions/workflows/tests.yml/badge.svg)](https://github.com/Kirtan5928/SE_Shield/actions) |
+| **[ThreatMapper Pro](https://github.com/Kirtan5928/ThreatMapper-Pro)** | False alarms cut from **608 to 0** on 2,000 real Hadoop logs, after tuning two rules on them | [![tests](https://github.com/Kirtan5928/ThreatMapper-Pro/actions/workflows/tests.yml/badge.svg)](https://github.com/Kirtan5928/ThreatMapper-Pro/actions) |
+| **[RAG Compliance Copilot](https://github.com/Kirtan5928/rag-compliance-copilot)** | Recall@5 up from **78% to 94%** with hybrid search, on 18 questions | [![backend](https://github.com/Kirtan5928/rag-compliance-copilot/actions/workflows/backend.yml/badge.svg)](https://github.com/Kirtan5928/rag-compliance-copilot/actions) |
+| **[Cross-Dataset NIDS](https://github.com/Kirtan5928/NIDS-Cross-Dataset)** | **97.3%** accuracy on UNSW-NB15, the harder of its two datasets | |
 
 ---
 
