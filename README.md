@@ -1,21 +1,32 @@
-# 💫 About Me:
-Artificial Intelligence and Machine Learning at the intersection of cybersecurity<br>Happy to collaborate and work towards open source works and projects<br> Final Year CSE Student at MSRIT
+# Kirtan J Gowda
 
+Final-year Computer Science (Cyber Security) student at Ramaiah Institute of Technology, Bengaluru. I build machine learning systems for security, and I test them on real data before I trust them. I recently completed a project internship at DRDO's Aeronautical Development Establishment.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kirtan.05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kirtan5928) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@thatcb300rguy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kirtangowda2005@gmail.com) 
+[LinkedIn](https://www.linkedin.com/in/kirtan5928) · [Email](mailto:kirtangowda2005@gmail.com)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Kirtan5928&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Kirtan5928&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kirtan5928&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What it does | Result | Checks |
+| --- | --- | --- | --- |
+| [SE Shield](https://github.com/Kirtan5928/SE_Shield) | Detects phishing and social engineering messages | 96.9% recall and precision on 10,925 held-out messages (first-stage classifier) | [![tests](https://github.com/Kirtan5928/SE_Shield/actions/workflows/tests.yml/badge.svg)](https://github.com/Kirtan5928/SE_Shield/actions) |
+| [ThreatMapper Pro](https://github.com/Kirtan5928/ThreatMapper-Pro) | Maps log lines to MITRE ATT&CK techniques | False alarms cut from 608 to 0 on 2,000 real Hadoop logs, after tuning two rules on them | [![tests](https://github.com/Kirtan5928/ThreatMapper-Pro/actions/workflows/tests.yml/badge.svg)](https://github.com/Kirtan5928/ThreatMapper-Pro/actions) |
+| [RAG Compliance Copilot](https://github.com/Kirtan5928/rag-compliance-copilot) | Answers questions on ESG reports and cites the page | Recall@5 up from 78% to 94% with hybrid search, on 18 questions | [![backend](https://github.com/Kirtan5928/rag-compliance-copilot/actions/workflows/backend.yml/badge.svg)](https://github.com/Kirtan5928/rag-compliance-copilot/actions) [![frontend](https://github.com/Kirtan5928/rag-frontend/actions/workflows/frontend.yml/badge.svg)](https://github.com/Kirtan5928/rag-frontend/actions) |
+| [Cross-Dataset NIDS](https://github.com/Kirtan5928/NIDS-Cross-Dataset) | Detects network intrusions across two public datasets | 97.3% accuracy on UNSW-NB15, the harder dataset | |
 
----
-[![](https://komarev.com/ghpvc/?username=Kirtan5928&icon=0&color=0)](https://visitcount.itsvg.in)
+## How I work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Automated checks:** GitHub Actions runs tests or a build on every push to main in the projects with a badge above.
+
+**Pull requests:** larger changes, such as the SE Shield data leak fix, go through a branch and a pull request.
+
+**Honest evaluation:** each README states what was measured, on which data, and what the numbers do not show.
+
+## Tools
+
+**Languages:** Python, Java, SQL
+
+**Machine learning:** scikit-learn, XGBoost, Hugging Face Transformers, Pandas, NumPy
+
+**LLMs and retrieval:** Qdrant, BM25, Ollama
+
+**Engineering:** FastAPI, React, Git, GitHub Actions, Linux
